@@ -1,0 +1,14 @@
+# Exclude large files
+*.pbix
+*.ipynb_checkpoints
+__pycache__/
+*.pyc
+
+# Exclude raw data (too large for GitHub)
+data/*.csv
+!data/*_cleaned.csv
+
+# Exclude secrets
+config/
+.env
+*.key
